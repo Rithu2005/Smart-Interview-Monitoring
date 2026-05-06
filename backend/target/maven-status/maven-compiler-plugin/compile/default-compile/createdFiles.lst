@@ -1,0 +1,9 @@
+com\smartdesk\backend\SmartDeskBackendApplication.class
+com\smartdesk\backend\repository\CandidateRepository.class
+com\smartdesk\backend\repository\ActivityLogRepository.class
+com\smartdesk\backend\controller\MonitoringController.class
+com\smartdesk\backend\service\CandidateService.class
+com\smartdesk\backend\config\WebConfig$1.class
+com\smartdesk\backend\entity\ActivityLog.class
+com\smartdesk\backend\config\WebConfig.class
+com\smartdesk\backend\entity\Candidate.class
